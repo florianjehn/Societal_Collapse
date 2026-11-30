@@ -26,7 +26,7 @@ In the non AI + bio GCR research I am most connected to the line of research tha
 
 ![GCR Overview](https://raw.githubusercontent.com/florianjehn/Societal_Collapse/main/assets/img/scope_of_terms.png)
 
-Figure 1: Overview of what the different terms encompass and what they exclude. 
+Figure 1: Overview of what the different terms encompass and what they exclude. Note that the boxes are not drawn to scale, as this would make the GCR outside of AI and bio boxes so tiny you could not read them. 
 
 # Disclaimer
 
