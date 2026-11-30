@@ -52,7 +52,7 @@ So, it seems when it comes to funding GCR outside of AI and bio is in dire strai
 
 Figure 4: Staffing levels at the main GCR or multi hazard organisations outside of AI and bio. This list is my subjective choice of who I see as relevant, so treat it with a grain of salt. 
 
-Today only two major research organisations are left: CSER and ALLFED. As CSER now has a heavy teaching focus and has lost many of its most well known GCR scholars, you could even say that ALLFED is the last remaining major GCR research org outside AI and bio. Generally, the amount of researchers has declined especially steeply and is now on a level again comparable to 2016 (Figure 5). 
+Today only two major research organisations are left: CSER and ALLFED. As CSER now has a heavy teaching focus and has lost many of its most well known GCR scholars, you could even say that ALLFED is the last remaining major GCR research org without an explicit primary focus on AI and bio. Generally, the amount of researchers has declined especially steeply and is now on a level again comparable to 2016 (Figure 5). 
 
 ![Staff functions over time](https://raw.githubusercontent.com/florianjehn/Societal_Collapse/main/assets/img/gcr-staff_functions.png)
 
