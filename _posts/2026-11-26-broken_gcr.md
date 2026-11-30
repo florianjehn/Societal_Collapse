@@ -48,13 +48,13 @@ Figure 3: Funding to GCR outside of AI and bio over time.
 
 So, it seems when it comes to funding GCR outside of AI and bio is in dire straits (3). Little money to begin with and drying up more each year. But, how is the picture when it comes to how many people work on this? Maybe all the GCR orgs outside AI and bio have found other ways to get more money? Unfortunately, the answer is: no. Staffing levels hit their peak in 2021 and have been declining since then (or at least stagnating the last few years) (Figure 4). 
 
-![Org Staff over time](https://raw.githubusercontent.com/florianjehn/Societal_Collapse/main/assets/img/gcr-staff_function.png)
+![Org Staff over time](https://raw.githubusercontent.com/florianjehn/Societal_Collapse/main/assets/img/gcr-staff.png)
 
 Figure 4: Staffing levels at the main GCR or multi hazard organisations outside of AI and bio. This list is my subjective choice of who I see as relevant, so treat it with a grain of salt. 
 
 Today only two major research organisations are left: CSER and ALLFED. As CSER now has a heavy teaching focus and has lost many of its most well known GCR scholars, you could even say that ALLFED is the last remaining major GCR research org without an explicit primary focus on AI and bio. Generally, the amount of researchers has declined especially steeply and is now on a level again comparable to 2016 (Figure 5). 
 
-![Staff functions over time](https://raw.githubusercontent.com/florianjehn/Societal_Collapse/main/assets/img/gcr-staff.png)
+![Staff functions over time](https://raw.githubusercontent.com/florianjehn/Societal_Collapse/main/assets/img/gcr-staff_functions.png)
 
 Figure 5: Staffing levels by their main focus in the main GCR or multi hazard organisations outside AI and bio. This list is my subjective choice of who I see as relevant, so treat it with a grain of salt. Also, the role descriptions are partly from what I know people are actually doing and partly from the website descriptions. There might be more policy and teaching people in the past that I did not pick up or do not know about. 
 
